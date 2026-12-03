@@ -14,7 +14,7 @@ Some notable examples from previous semesters includes:
 
 ## Important Dates
 
-* [Phase 1] Due Date: 2026/05/21 23:59:00 
+* [Phase 1] Due Date: 2026/12/14 23:59:00 
   [Submit API Choices on Microsoft Form][submission-form]
 
 
@@ -23,7 +23,8 @@ Some notable examples from previous semesters includes:
 ​	The account should have the extension **@login.cuny.edu**, It is **NOT your qmail account.**  
 ​	If the link is not working, use an incognito window and login again.
 
-* [Phase 2] Due Date: 2025/05/26 23:59:00 [Submit on BrightSpace: Note :00 seconds BrightSpace does not track seconds]
+* [Phase 2] Submit on BrightSpace
+  Due Date: 2025/12/18 23:59:00  [Note :00 seconds BrightSpace does not track seconds]
 
 
 
@@ -31,16 +32,28 @@ Some notable examples from previous semesters includes:
 
 If any of these are missing no partial credit will be awarded:  
 
-1. Project code that satisfies restrictions.  Please be careful with this, projects submitted that do not follow the minimum guidelines will be awarded a zero.
-
-2. An HTTP sequence diagram which shows all **HTTP** requests/responses made between client and server. 
+1. An HTTP sequence diagram which shows all **HTTP** requests/responses made between client and server. 
    (Be sure to **not** include TCP handshakes and ACKs which should be abstracted away)
 
    [Here is an example of what I want](https://sequencediagram.org/index.html#initialData=C4S2BsFMAIBUHsAm8QGdjQPIEECuwALaAJgDoAGaPQ+AJxAC8BDUeAO2gGEkYAxceAHdoAKBEAHJrVABjEJLYZgSFOlIz4AWwlTZ8pougAhWkNSRaO6SDkKM2ceOgBlCwDcLVvXehNxIUmVkNGB1LTEAc1NcJwARSHAQD1poXjptEzMLAFoAPgAKAEYASgcnV1pkgC4AKhqACQBRbFjGgCU6gB02AHFG2GgAemh62FgABUHibvr4dCqBGSZwAjngKoBmcm2RMpd3HIKSzMFzWiroOqaW9q62UYmpkm3uuqNMWIBNO4BtUYBZAAyAF1oCA2IhIAAPUgEYCacDQDSKSCKVBiVGISLRJwAVTOLlwACNNGBUKl0mITmc8kVSo59pULLUGs1Wh0at0+gNBkxEIgAPrAJioADWAH5hWKALwAbylooAviMxpNpvc1gt4EsVpqtjsRGx4MAYPBklQGRVqtA2gZkAiAJ7QCKoiwsGBMaDod2kbrOYUmsHkmT0WTLaAAMzoXGcbV40HEphNMlYbF9bAAkhg0L5wKh4NBcOZEJHo8iTVCMInIGc3CwQOx0-66DBCDBJCAUuCvQHIEKRaLoP8-N1oNBAEQE0AA0pAHRdvSbRxPoAA1Za4SAXBUYiHY+AxVKmRTZTgEAxsBI2yCITuQFPk-LjYmJGTFMR7K2HOnU5mXVk3DkZlVJ4tnVQFtXrdgqjhYBxFQKpBkGIJVFCDRNEGeAmHwAheWwuhGEgcUZESVFgAFEBEGlAASWViJAUjyMQRVugAMlQDRxEgajZXY+BOMVNje24hdIEVMQjUDM0LAtcoDloAAaH9zmgHoC2UaBkJCKhxgzDSCwECJuztZ1aAMDBNCdMpgxIxRGOgbo218IkQESYAnXU8ETVMlNoEEMAiAdfcUk42h8zYcNNPQXwZA0XBDG6OLIRSHiONE6BaFwKByR+WhID5eTcr5QRQ0geTISgE15NIarQW6Hje2VPzwERIkYDimQzzYF0S2MnMi2vPToAEeBRQPQLcBSBVoHYdLIGACa2HE41TXNJSqiUr1IBraBQPk+y2E4QqTXJT0L2EXKAEcNyi9TItQrRuijWhBCkG8uugWibLIii9t4zjfoasQRCU2kSjusJNBZa52Tubkhkw7DcJoegGEIuiGIo7j0dsijmLYNjUuE1KBJE4SGpVR51VmeYYLghCkJUEIIZEPiMFgAgcyWDhWq9VZpDkWgZFwMABpACMNIIGAiVMU5pJzZZCsQJ0DO6sFFpEcG0NB4o1quNlbk5e5gOIZ5yFeGp3i+X4ARBaBwMMjg0lobQqRlmkjmKTWtHWt3pNQGJxBI8l+toAVws0D0IQTEVUEEOgS3BJ7NEg9XMRZ8Q2Y54MDGgHnUD54ABaFkWE-FxzpayFIzxO8BFadKIzIGkLSVQVAG3VjXGbULWPd1-8YcNh41VN83Le+Q2-lgIFQSdzRfDFcEIjBcXxt8szBobwwaL+tLm7QNv2HJBy1Ml3wGQo0ixfoksiSdGjse+pjRGB33aG1r3IY21AmAdckHRrEQadO7BG7lobWa0-zQwNkBSmO1yBgQgqmLUOpVjzH1OQQYuUZCQCSH2DQkIiI8CxjwEmQlt6A0NMtaa5oP6KVflUNo15bw+Q2kSJgMhBzqQ-HJXy-kPr4LSsZeq7pFTpjHJOARQZfCzWrOYRQKdpriz3q3duv1OJyAjDYZY4B3Kn3xBYAA5OSaEgcbBgATBYFuB82BLjHKWZKD9GLKg8iibyGA-KEAln1M4YcmARyMdFWKhhErSW3sTZ0wtyrghrGI5cIkpFPRerQSEN92GcILA-QsbAOoGG6qQJaklVr0K-ltcku19qHTysdaRZ1ZpXRrMAY+Q0IK6jQdsDBWCcEeAFJIx6dAklvSXrREhvgo7CJNGJV2ldtbcKZOcPWAFYb9CGJ03BPSeCEMhMQyEpD3RkxERTNUMxNSLGWKg9Y6CdxYhEFEfcTgjBpJPJ1C8iIECilRNARoUIcldRgI+egdYTRvkoYU6SszrT6PJHUESdR57QHee5fS8ARoHjqAqOo75LRyW1n4AIH8ob60AmwcYmBnA8gRoQXkMUayoCFCND5Q8pjHPmLiwIXd7qaG6NwFEx5YAOk4hcPwpilipkGFCbIghJXZCTtkCaUBsk8EQKPD449uiOMxp9eiOMmIsUceYEMc05R6rvLlYAAkBFGpIQUlaYKsVzPkqy-FrgITkk1RjRAe1jUGuAJ6kZ6kXQYHYdg1uel3k2LYOzVsBBcowDQuIdgpFyQmmahLGA2AdJVHNg-CidQLgX0UFfbajkhXQHyOIZ8NhijdHyP1Est1vKDlyvmCa2DCzfxdHtZR1jUB7WMs5Zqi8q1sDqA-fVprc0JlMB4ckQgLyhQ5k4eA4sS1loBe6Yo+0R08AnblWRpEFFLugPo2gASu3t0Gp5N0PkPFECDfuRQYhHXsohjMu11QFkDxgcPYgLxh0WxVb8AAUs4TAAA5UE5YmDgldUGmldKw2TIkjalI4KLAOv8GykBHKqiylg63eDqJlQ5gvNeUWHBHKSz5BYJpl63G8M8QYJ0mJ42eWmuR0+CAsPaQzFcvcB5KnujgAOTFsk5k4ow-ij90DiWkp5E24Agw3DECQgOckjKqaaifVhiG3RqB80YCnC4Rg8q5RSHUXD1L8PKAQ3cblJpeX8s3GfYVKdBgACswrKqthPYDYHQTDJ5esBUkytMoRfR7VD8z+7SfUyPP9Y8gMgfA-w9g9mfVIiOteAULA9p1DlXUPa1VSCIaoVJFDb60OhaZmhKozrEDkjYRw6AvnQMyKbZfd6jkpqEBYGvYMmWlVsDlZOviFg3JIlS1Btg5IABEtN4KIQ-oMfOQhYADnFBqhUTiZu8ZuTiVI4JwyMJvFg4AInGTJHAfQqTRLYugX2uBEV7ccNyrEkh6htrRPJDoZXBhTDTuDVlK9xRGlhMguQ8YYpr9NrbXKVyzLJ1oC1MutdRpig1LPrQlM2Wb8PaSei0SuG836ZLZW4INbYoNuUXlAOJxhyphiA-ld37N27ixZ-WbeLAGJ421BLENAgcf7kgp4OGnYonFXKAA)
 
-3. **A screencast where students will record them walking through their project and code.**
+2. Project code that satisfies restrictions.  Please be careful with this, projects submitted that do not follow the minimum guidelines will be awarded a zero.
+   Reread all coding restrictions before starting your presentation.
 
-In the past semesters students have submitted code without a recording, those students earned a zero.
+3. **A screencast where students will record them walking through their project and code.**
+   In the past semesters students have submitted code without a recording, those students earned a zero.
+
+   **WARNING: Do not underestimate the time required to prepare and record your screencast.**
+
+   You should allocate **at least 2-3 hours on the day you plan to record** for setup, preparation, and recording. This may seem excessive for a 15–20 minute screencast, but almost every student spends considerably more time recording than the required screencast length.
+
+   You may be unfamiliar with recording screencasts, organizing your presentation, and walking through your code while explaining it. Allow yourself sufficient time to work through these challenges, make corrections, and produce a complete recording.
+
+   Every semester, I see submissions where the **operating system clock visible in the screencast shows 11:45 PM on the night the assignment is due**. The student is visibly rushed, unprepared, and trying to finish both the recording and the submission at the same time. Predictably, the quality of these presentations is not passable.
+
+   Do not leave this until the final few minutes before the deadline. Starting your recording at the last minute is not a reasonable approach and puts your submission at unnecessary risk.
+
+   You may submit as many time as you want prior to the deadline.  I will only grade the most recent submission.
 
 
 
@@ -141,7 +154,7 @@ If the library is available on **nodejs.org** ✅ you can use it (fs, http, http
 
 ### Promise, Fetch, and Async/Await notation is banned
 
-We have covered callback and observer pattern this semester, your solution must demonstrate understanding of these techniques.  More specifically your solution should use either `https.request()` or `https.get()` for the API calls.
+We have covered callback and observer pattern this semester, your solution must demonstrate understanding of these techniques.  More specifically your solution should use either `https.request()` (recommended) or `https.get()` for the API calls.
 
 
 
@@ -188,7 +201,7 @@ First check this list to see which pairing of API's your fellow classmates have 
 
 
 **This document is set to READ ONLY - You will NOT be editing this document**
-<https://cuny907-my.sharepoint.com/:x:/g/personal/raymond_law43_login_cuny_edu/IQAnpY3p3XbITJa4N5e97MJ5AWllBWIAw-eoQuX6Rq0jfx0?e=ory6DE>
+<https://cuny907-my.sharepoint.com/:x:/g/personal/raymond_law43_login_cuny_edu/IQAWYt846lezQ5_UolfKipVkATuvmP2gpDY7olW-wbBAJ5s?e=CDB8vT&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMH0>
 **This document is set to READ ONLY - You will NOT be editing this document**
 
 
@@ -365,11 +378,17 @@ A screencast will consist of:
 
 ### Screencast Length
 
-15 minutes is ideal.  Try to keep your screencast under 20 minutes, this is not a requirement (I've received much longer screencasts 1hr+, this is also fine)
+The expected screencast length is **15–20 minutes**, but this is a guideline rather than a strict requirement. I have received screencasts that were considerably longer.
 
-There is no minimum time requirement, if you think you can hit all the requirements quickly feel free to submit a shorter screencast - but note for shorter screencasts I will be very critical of things missing.
+You will be evaluated on the **clarity, depth, and robustness of your presentation**, not simply its length.
 
-Don't worry too much about the quality of the recording as long as the bullet points are hit and you demonstrate understanding of your code, the video does not need to be professionally recorded and edited.
+I believe it would be difficult to provide a comprehensive explanation, demonstrate how the key topics covered in class apply to your work, and address all of the required questions in significantly less than 15 minutes. There is simply too much material to cover effectively in a shorter timeframe.
+
+**Submissions that fall significantly below the expected time frame will be held to a much higher standard of scrutiny.** The expectation is that you have set aside adequate time to prepare and record your screencast, rather than attempting to put it together in the final few minutes before the deadline. Recording and presenting a screencast may be unfamiliar territory, and you should account for the additional time needed to become comfortable explaining your work on camera.
+
+As a reminder recordings take way longer than students expect, allocate 2-3 hours for it even if its just a 15-20minute recording.
+
+Finally, don't worry too much about the production quality of your recording. As long as you address the required bullet points and demonstrate a clear understanding of your code, your screencast does not need to be professionally recorded or edited.
 
 ### How to Record a Screencast
 
@@ -424,19 +443,21 @@ Save all code into a directory `CS355-FP-########` replacing `#` with your Stude
 
 Submit 3 items via Brightspace under Assignments
 
-1. Screencast Recording (either as a file [~2GB max size] or a YouTube URL)
+1. Sequence Diagram (Export the sequence diagram as a PNG - 4th button on sidebar)
 2. Project Code
-3. Sequence Diagram (Export the sequence diagram as a PNG - 4th button on sidebar)
+3. Screencast Recording (either as a file [~2GB max size] or a YouTube URL)
 
 
 
 
 ## Due Date
 
-* May 26th, 2025 23:59:00 PM (note the :00) [BrightSpace Limitation]
+* Dec 18th, 2026 23:59:00 PM (note the :00) [BrightSpace Limitation]
 
 * The form is scheduled to close automatically at this date and uploading may take a bit of time depending on your connection speed so have it submitted a bit before the deadline.
 
+* You may resubmit as many times as you want up to the due date, I will only grade the most recent submission.
 
 
-[submission-form]: https://forms.cloud.microsoft/r/D9bua9XLFw
+
+[submission-form]: https://forms.cloud.microsoft/r/5PSDtbhd9X
